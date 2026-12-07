@@ -1,6 +1,8 @@
 ---
 import { Image } from 'astro:assets';
 
+import '../styles/global.css';
+
 import githubLogo from '/src/assets/github.svg';
 import linkedinLogo from '/src/assets/linkedin.svg';
 
@@ -41,36 +43,3 @@ const { title } = Astro.props;
 	</body>
 </html>
 
-<style is:global>
-	* {
-		marrgin: 0;
-		padding: 0;
-	}
-
-	::-webkit-scrollbar {
-		width: 12px;
-		background-color: #3f3f46;
-	}
-
-	::-webkit-scrollbar-thumb {
-		background-color: #09090b;
-		border-radius: 10px;
-		border: 2px solid #3f3f46;
-	}
-
-	html {
-		font-family: 'Raleway', sans-serif;
-		background-color: #F6F6F6;
-	}
-
-	body {
-		display: flex;
-		flex-direction: column;
-		min-height: 100vh;
-		overflow-x: hidden;
-	}
-
-	main {
-		flex-grow: 1;
-	}
-</style>

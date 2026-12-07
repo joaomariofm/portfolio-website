@@ -1,9 +1,12 @@
 import { defineConfig } from 'astro/config';
-
-// https://astro.build/config
-import tailwind from "@astrojs/tailwind";
+import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
-  integrations: [tailwind()]
+  // Astro 7 defaults to "jsx", which drops whitespace around line breaks
+  // between text and inline tags (e.g. "Desenvolvedor<span>Frontend</span>").
+  compressHTML: true,
+  vite: {
+    plugins: [tailwindcss()],
+  },
 });
